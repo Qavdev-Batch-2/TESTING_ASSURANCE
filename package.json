@@ -1,0 +1,14 @@
+{
+  "name": "testing_assurance",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "John Tester",
+  "license": "ISC",
+  "description": "Automated testing for the testing_assurance package.",
+  "devDependencies": {
+    "cypress": "^10.4.0"
+  }
+}
